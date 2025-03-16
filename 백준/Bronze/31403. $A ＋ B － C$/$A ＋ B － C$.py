@@ -1,0 +1,6 @@
+a = int(input())
+b = int(input())
+c = int(input())
+print(a + b - c)
+n = (str(a) + str(b))
+print(int(n) - c)
